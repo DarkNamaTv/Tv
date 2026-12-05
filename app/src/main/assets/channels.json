@@ -1847,6 +1847,17 @@
     ]
   },
   {
+    "id": "RaheNejatTV.us",
+    "name": "Rahe Nejat TV",
+    "logo": "",
+    "categories": [
+      "religious"
+    ],
+    "urls": [
+      "https://hls.rahenejat.live/hls/stream.m3u8"
+    ]
+  },
+  {
     "id": "RasoulallahTv.ir",
     "name": "RasoulallahTv",
     "logo": "https://i.imgur.com/Jh5ADee.png",
