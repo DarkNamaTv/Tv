@@ -11,7 +11,7 @@
   <img src="assets/features.svg" alt="Dark TV" width="80%" />
 
 
-  <img src="assets/darktv-bar.svg" alt="DarkTV" width="100%">
+  <img src="assets/darktv-slim.svg" alt="DarkTV" width="100%">
   
 </div>
 
@@ -40,5 +40,5 @@
 <a href="https://darknessshade.github.io/TV/"><b> نسخه وب ↗</b></a>
 
 <p align="center">
-  <img src="assets/darktv-slim.svg" alt="DarkTV" width="100%">
+  <img src="assets/darktv-bar.svg" alt="DarkTV" width="100%">
 </p>
