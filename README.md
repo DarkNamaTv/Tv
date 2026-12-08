@@ -1,6 +1,6 @@
 <div align="center">
   
-  <img src="assets/animated-logo.svg" alt="Dark TV" width="100%" />
+  <img src="assets/darktv-all-channels.svg" alt="Dark TV" width="100%" />
 
   <h2>Dark TV تلویزیون آنلاین</h2>
   
