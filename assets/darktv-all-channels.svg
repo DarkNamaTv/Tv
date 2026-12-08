@@ -147,7 +147,7 @@
     <!-- stats -->
     <path d="M986 62V268" stroke="url(#gold)" stroke-opacity="0.5" stroke-width="1"/>
     <g text-anchor="middle">
-      <text x="1043" y="104" font-family="'Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="38" font-weight="700" fill="url(#word)">۳۳۰</text>
+      <text x="1043" y="104" font-family="'Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="38" font-weight="700" fill="url(#word)">۴۰۰</text>
       <text x="1043" y="124" font-family="Vazirmatn,'Vazir','Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="12" fill="#A9A4B8">شبکه زنده</text>
       <rect x="1013" y="138" width="60" height="1" fill="#E9C98A" fill-opacity="0.35"/>
       <text x="1043" y="180" font-family="'Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="38" font-weight="700" fill="url(#word)">۲۰</text>
