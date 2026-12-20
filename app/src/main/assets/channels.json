@@ -688,6 +688,7 @@
       "kids"
     ],
     "urls": [
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
       "https://ncdn.telewebion.ir/omid/live/playlist.m3u8"
     ]
   },
@@ -1072,6 +1073,7 @@
       "entertainment"
     ],
     "urls": [
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8",
       "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8"
     ]
   },
@@ -1518,7 +1520,8 @@
       "news"
     ],
     "urls": [
-      "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8"
+      "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8"
     ]
   },
   {
@@ -1802,6 +1805,7 @@
       "movies"
     ],
     "urls": [
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
       "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8"
     ]
   },
