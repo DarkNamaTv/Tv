@@ -641,7 +641,6 @@
       "general"
     ],
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8",
       "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8"
     ]
   },
@@ -653,7 +652,6 @@
       "general"
     ],
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
       "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8"
     ]
   },
@@ -665,7 +663,6 @@
       "sports"
     ],
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
       "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8"
     ]
   },
@@ -677,7 +674,6 @@
       "culture"
     ],
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
       "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8"
     ]
   },
@@ -700,7 +696,6 @@
       "kids"
     ],
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
       "https://ncdn.telewebion.ir/omid/live/playlist.m3u8"
     ]
   },
@@ -1085,7 +1080,6 @@
       "entertainment"
     ],
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8",
       "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8"
     ]
   },
@@ -1097,7 +1091,6 @@
       "entertainment"
     ],
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8",
       "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8"
     ]
   },
@@ -1532,8 +1525,7 @@
       "news"
     ],
     "urls": [
-      "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8"
+      "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8"
     ]
   },
   {
@@ -1817,7 +1809,6 @@
       "movies"
     ],
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
       "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8"
     ]
   },
